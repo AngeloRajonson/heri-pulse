@@ -1,0 +1,14 @@
+{
+  "name": "heri-pulse",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @heri/frontend & npm run start:dev -w @heri/backend",
+    "build": "npm run build -w @heri/frontend && npm run build -w @heri/backend",
+    "seed": "npm run seed -w @heri/backend"
+  }
+}

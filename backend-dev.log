@@ -1,0 +1,85 @@
+
+> @heri/backend@1.0.0 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m16:55:56[0m] Starting compilation in watch mode...
+
+[[90m16:56:02[0m] Found 0 errors. Watching for file changes.
+
+(node:8976) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +75ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mNotificationsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +6ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDashboardModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPlanningModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mQaModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAlertsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mWallboardModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImportsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAgentsModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mActivitiesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mReportingModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSyncModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mKpiModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/v1/auth}:[39m[38;5;3m +39ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/login, POST} route[39m[38;5;3m +6ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/refresh, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/v1/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/users/me, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mKpiController {/api/v1/kpis}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/simulate, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/clone, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/archive, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/update, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/kpis/snapshots, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/api/v1/audit}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/audit/logs, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mDashboardController {/api/v1/dashboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/dashboard/command-center, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mSyncController {/api/v1/sync}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/sync/status, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/sync/run, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAgentsController {/api/v1/agents}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/agents, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/agents, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/agents/:id, PATCH} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/agents/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPlanningController {/api/v1/planning}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/planning, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/planning/shift, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mQaController {/api/v1/qa}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/qa/coaching, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/qa/evaluate, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mReportingController {/api/v1/reporting}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reporting/jobs, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reporting/export, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/reporting/download/:filename, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAlertsController {/api/v1/alerts}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/alerts, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mWallboardController {/api/v1/wallboard}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/wallboard/live, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImportsController {/api/v1/imports}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/imports/preview-mapping, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mActivitiesController {/api/v1/activities}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/activities, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/activities, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/activities/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:04 [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/activities/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 19368  - [39m11/05/2026 16:56:05 [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +161ms[39m
