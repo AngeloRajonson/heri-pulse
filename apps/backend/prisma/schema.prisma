@@ -1,0 +1,114 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  ADMIN
+  DIRECTION
+  MANAGER
+  COACH
+  QA
+  AGENT
+  READ_ONLY
+}
+
+model User {
+  id             String          @id @default(cuid())
+  email          String          @unique
+  passwordHash   String
+  fullName       String
+  role           Role
+  isLocked       Boolean         @default(false)
+  failedAttempts Int             @default(0)
+  refreshToken   String?
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+  loginActivities LoginActivity[]
+}
+
+model LoginActivity {
+  id        String   @id @default(cuid())
+  userId    String
+  ipAddress String
+  success   Boolean
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Agent {
+  id           String   @id @default(cuid())
+  matricule    String   @unique
+  fullName     String
+  email        String   @unique
+  activity     String
+  team         String
+  score        Float    @default(0)
+  createdAt    DateTime @default(now())
+}
+
+model Activity {
+  id        String   @id @default(cuid())
+  name      String
+  code      String   @unique
+  createdAt DateTime @default(now())
+}
+
+model KpiDefinition {
+  id             String   @id @default(cuid())
+  name           String
+  activity       String
+  formula        String
+  objective      Float
+  threshold      Float
+  weight         Float    @default(1)
+  version        Int      @default(1)
+  isArchived     Boolean  @default(false)
+  createdAt      DateTime @default(now())
+  snapshots      KpiSnapshot[]
+  audits         KpiAudit[]
+}
+
+model KpiSnapshot {
+  id              String   @id @default(cuid())
+  kpiDefinitionId String
+  value           Float
+  context         Json?
+  createdAt       DateTime @default(now())
+  kpiDefinition   KpiDefinition @relation(fields: [kpiDefinitionId], references: [id], onDelete: Cascade)
+}
+
+model KpiAudit {
+  id              String   @id @default(cuid())
+  kpiDefinitionId String
+  action          String
+  actorEmail      String
+  payload         Json?
+  createdAt       DateTime @default(now())
+  kpiDefinition   KpiDefinition @relation(fields: [kpiDefinitionId], references: [id], onDelete: Cascade)
+}
+
+model ReportJob {
+  id          String   @id @default(cuid())
+  type        String
+  status      String
+  filename    String?
+  requestedBy String
+  filters     Json?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model AuditLog {
+  id          String   @id @default(cuid())
+  actorEmail  String
+  module      String
+  action      String
+  payload     Json?
+  createdAt   DateTime @default(now())
+}

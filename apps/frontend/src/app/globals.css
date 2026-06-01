@@ -1,0 +1,22 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ffffff;
+  --fg: #15211a;
+}
+
+.dark {
+  --bg: #0f1711;
+  --fg: #e7f3ea;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.glass {
+  @apply backdrop-blur-xl bg-white/70 dark:bg-white/10 border border-white/20;
+}

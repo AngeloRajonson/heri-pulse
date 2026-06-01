@@ -1,0 +1,25 @@
+matricule,fullName,email,activity,team,score
+HERI-0024,Agent 24,agent24@heri.mg,Service Client,Team 4,94
+HERI-0023,Agent 23,agent23@heri.mg,Back Office,Team 3,93
+HERI-0022,Agent 22,agent22@heri.mg,NPS,Team 2,92
+HERI-0021,Agent 21,agent21@heri.mg,Recouvrement,Team 1,91
+HERI-0020,Agent 20,agent20@heri.mg,Activation,Team 4,90
+HERI-0019,Agent 19,agent19@heri.mg,SAV,Team 3,89
+HERI-0018,Agent 18,agent18@heri.mg,Service Client,Team 2,88
+HERI-0017,Agent 17,agent17@heri.mg,Back Office,Team 1,87
+HERI-0016,Agent 16,agent16@heri.mg,NPS,Team 4,86
+HERI-0015,Agent 15,agent15@heri.mg,Recouvrement,Team 3,85
+HERI-0014,Agent 14,agent14@heri.mg,Activation,Team 2,84
+HERI-0013,Agent 13,agent13@heri.mg,SAV,Team 1,83
+HERI-0012,Agent 12,agent12@heri.mg,Service Client,Team 4,82
+HERI-0011,Agent 11,agent11@heri.mg,Back Office,Team 3,81
+HERI-0010,Agent 10,agent10@heri.mg,NPS,Team 2,80
+HERI-0009,Agent 9,agent9@heri.mg,Recouvrement,Team 1,79
+HERI-0008,Agent 8,agent8@heri.mg,Activation,Team 4,78
+HERI-0007,Agent 7,agent7@heri.mg,SAV,Team 3,77
+HERI-0006,Agent 6,agent6@heri.mg,Service Client,Team 2,76
+HERI-0005,Agent 5,agent5@heri.mg,Back Office,Team 1,75
+HERI-0004,Agent 4,agent4@heri.mg,NPS,Team 4,74
+HERI-0003,Agent 3,agent3@heri.mg,Recouvrement,Team 3,73
+HERI-0002,Agent 2,agent2@heri.mg,Activation,Team 2,72
+HERI-0001,Agent 1,agent1@heri.mg,SAV,Team 1,71
